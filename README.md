@@ -23,9 +23,6 @@
 - **System Monitoring:** CPU, memory, disk usage, system logs, and `journalctl`.
 - **Bash Scripting:** Variables, conditions, functions, loops, error handling, and automation.
 
-## Practical Tasks
-1. **Directory Backup Utility:** Automated directory backup using compressed archives, timestamps, disk-space checks, and logging.
-2. **System Health Report:** Generated a report containing system information, CPU, memory, disk usage, processes, and network interfaces.
 
 # Shell Scripting Training
 
@@ -39,4 +36,10 @@
 - **Functions:** Creating and calling reusable functions in shell scripts.
 - **Input/Output:** Reading user input, output redirection, pipes, and file handling.
 - **Task Automation:** Automating repetitive Linux tasks using Bash scripts.
+
+# Task1
+
+1. **Linux Topics:**  Linux manages processes, memory, disks and running applications.
+2. **Directory Backup Utility:** Automated directory backup using compressed archives, timestamps, disk-space checks, and logging.
+3. **System Health Report:** Generated a report containing system information, CPU, memory, disk usage, processes, and network interfaces.
 
