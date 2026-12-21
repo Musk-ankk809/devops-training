@@ -55,3 +55,16 @@
 - **Network Security:** VPN, IPsec, DMZ, firewalls, and network segmentation.
 - **Network Monitoring:** Latency, bandwidth, jitter, packet loss, SNMP, and QoS.
 - **Networking Commands:** `ping`, `traceroute`, `tracepath`, `netstat`, `tcpdump`, `telnet`, and `ip`.
+# Git and GitHub Training
+
+## Topics Covered
+
+- **Git Basics:** Introduction to Git, version control, and repository management.
+- **Repository Management:** Initializing, cloning, and managing local and remote repositories.
+- **Basic Git Commands:** `git init`, `git add`, `git commit`, `git status`, and `git log`.
+- **Branching and Merging:** Creating, switching, merging, and deleting branches.
+- **Remote Repositories:** Working with `git remote`, `git fetch`, `git pull`, and `git push`.
+- **Undoing Changes:** Using `git reset`, `git revert`, and `git clean`.
+- **Collaboration:** Pull requests, code reviews, merge conflicts, and team collaboration.
+- **GitHub:** Repository creation, README files, and managing project changes.
+
