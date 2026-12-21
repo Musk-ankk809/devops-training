@@ -27,4 +27,16 @@
 1. **Directory Backup Utility:** Automated directory backup using compressed archives, timestamps, disk-space checks, and logging.
 2. **System Health Report:** Generated a report containing system information, CPU, memory, disk usage, processes, and network interfaces.
 
+# Shell Scripting Training
+
+## Topics Covered
+
+- **Shell Scripting Basics:** Introduction to Bash, script creation, execution, and shell commands.
+- **Variables:** Variable declaration, assignment, environment variables, and command substitution.
+- **Command-Line Arguments:** Using positional parameters such as `$1`, `$2`, and `$@`.
+- **Conditional Statements:** `if`, `if-else`, and comparison operators.
+- **Loops:** Using `for`, `while`, and `until` loops.
+- **Functions:** Creating and calling reusable functions in shell scripts.
+- **Input/Output:** Reading user input, output redirection, pipes, and file handling.
+- **Task Automation:** Automating repetitive Linux tasks using Bash scripts.
 
