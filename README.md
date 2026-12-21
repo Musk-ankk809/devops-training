@@ -43,3 +43,15 @@
 2. **Directory Backup Utility:** Automated directory backup using compressed archives, timestamps, disk-space checks, and logging.
 3. **System Health Report:** Generated a report containing system information, CPU, memory, disk usage, processes, and network interfaces.
 
+# Networking Training
+
+## Topics Covered
+
+- **Networking Fundamentals:** Network types, OSI model, TCP/IP model, and network communication.
+- **IP Addressing:** IPv4, IPv6, subnetting, subnet masks, CIDR, and private IP addresses.
+- **Networking Devices:** Routers, switches, hubs, gateways, and firewalls.
+- **Network Protocols:** TCP, UDP, HTTP, HTTPS, DNS, DHCP, and SMTP.
+- **Routing and Switching:** Static routing, dynamic routing, VLANs, default gateways, and ARP.
+- **Network Security:** VPN, IPsec, DMZ, firewalls, and network segmentation.
+- **Network Monitoring:** Latency, bandwidth, jitter, packet loss, SNMP, and QoS.
+- **Networking Commands:** `ping`, `traceroute`, `tracepath`, `netstat`, `tcpdump`, `telnet`, and `ip`.
