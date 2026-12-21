@@ -1,0 +1,30 @@
+
+## Training Objectives
+- Understand fundamentals of DevOps concepts.
+
+## Completed Modules
+- Linux 
+- Bash(Shell Scripting)
+- Task1
+- Networking
+- Git
+
+## Current Training Progress
+- Task2
+
+# Linux Training
+
+## Topics Covered
+- **Linux Basics:** File and directory management, Linux commands, directory structure.
+- **User Management:** Users, groups, sudo, and file permissions.
+- **Process Management:** Foreground/background processes, `ps`, `top`, `kill`, `jobs`, `bg`, and `fg`.
+- **Disk Management:** Partitions, filesystems, mounting, `df`, `du`, and `lsblk`.
+- **Networking:** IP addresses, TCP/UDP, DNS, ping, traceroute, netstat, tcpdump, and telnet.
+- **System Monitoring:** CPU, memory, disk usage, system logs, and `journalctl`.
+- **Bash Scripting:** Variables, conditions, functions, loops, error handling, and automation.
+
+## Practical Tasks
+1. **Directory Backup Utility:** Automated directory backup using compressed archives, timestamps, disk-space checks, and logging.
+2. **System Health Report:** Generated a report containing system information, CPU, memory, disk usage, processes, and network interfaces.
+
+
