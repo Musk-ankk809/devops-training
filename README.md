@@ -55,6 +55,7 @@
 - **Network Security:** VPN, IPsec, DMZ, firewalls, and network segmentation.
 - **Network Monitoring:** Latency, bandwidth, jitter, packet loss, SNMP, and QoS.
 - **Networking Commands:** `ping`, `traceroute`, `tracepath`, `netstat`, `tcpdump`, `telnet`, and `ip`.
+
 # Git and GitHub Training
 
 ## Topics Covered
@@ -68,3 +69,15 @@
 - **Collaboration:** Pull requests, code reviews, merge conflicts, and team collaboration.
 - **GitHub:** Repository creation, README files, and managing project changes.
 
+# Task2 Github Repo
+
+1. **Create Github Repo:**  github repo for each and every topics which are covered till now.
+
+# Task3 Linux, Networking & Git Practical
+
+## Tasks
+1. Web Server Setup Using Nginx
+2. Configuration Management Using Git
+3. Networking and Connectivity Investigation
+4. Bash Health Check Script
+5. Troubleshooting
